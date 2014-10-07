@@ -8,7 +8,7 @@ After enabling EPEL, we are ready to install ejabberd from the repositories. Do 
 
 > sudo yum install ejabberd
 
-Set Hostname
+# Set Hostname
 The host name of your ejabberd service is set in the ejabberd config. Edit this with your preferred editor of your choice. In this example, I will be using vim.
 
 sudo vim /etc/ejabberd/ejabberd.cfg 
