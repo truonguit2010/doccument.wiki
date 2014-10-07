@@ -18,13 +18,19 @@ The host name of your ejabberd service is set in the ejabberd config. Edit this 
 
 Find the hostname section (Line #91. It should look something like:
 
-%%%.   ================
-%%%'   SERVED HOSTNAMES
-%% hosts: Domains served by ejabberd.
-%% You can define one or several, for example:
-%% {hosts, ["example.net", "example.com", "example.org"]}.
-%%
-{hosts, ["localhost"]}.
+`%%%.   ================`
+
+`%%%'   SERVED HOSTNAMES`
+
+`%% hosts: Domains served by ejabberd.`
+
+`%% You can define one or several, for example:`
+
+`%% {hosts, ["example.net", "example.com", "example.org"]}.`
+
+`%%`
+
+`{hosts, ["localhost"]}.`
 
 We want to add a new hostname. This is done by editing the last line in the snippet. If we would like to add example.com, it would look like this:
 
