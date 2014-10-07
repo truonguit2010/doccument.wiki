@@ -2,7 +2,7 @@
 
 `sudo rpm -Uvh epel-release-6*.rpm`
 
-For more information on EPEL, click here.
+For more information on EPEL, click [here](http://fedoraproject.org/wiki/EPEL).
 
 After enabling EPEL, we are ready to install ejabberd from the repositories. Do the following as root.
 
