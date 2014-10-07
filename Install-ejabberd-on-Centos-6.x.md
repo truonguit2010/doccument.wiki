@@ -1,5 +1,6 @@
 # Install
 > wget http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+
 > sudo rpm -Uvh epel-release-6*.rpm
 
 For more information on EPEL, click [here](http://fedoraproject.org/wiki/EPEL).
@@ -9,10 +10,12 @@ After enabling EPEL, we are ready to install ejabberd from the repositories. Do 
 > sudo yum install ejabberd
 
 # Config
-Set Hostname
-The host name of your ejabberd service is set in the ejabberd config. Edit this with your preferred editor of your choice. In this example, I will be using vim.
+## Set Hostname
 
-sudo vim /etc/ejabberd/ejabberd.cfg 
+The host name of your ejabberd service is set in the ejabberd config. Edit this with your preferred editor of your choice. In this example, I will be using vi.
+
+> sudo vi /etc/ejabberd/ejabberd.cfg 
+
 Find the hostname section (Line #91. It should look something like:
 
 %%%.   ================
@@ -22,6 +25,7 @@ Find the hostname section (Line #91. It should look something like:
 %% {hosts, ["example.net", "example.com", "example.org"]}.
 %%
 {hosts, ["localhost"]}.
+
 We want to add a new hostname. This is done by editing the last line in the snippet. If we would like to add example.com, it would look like this:
 
 {hosts, ["localhost","example.com"]}.
@@ -30,7 +34,8 @@ Now that we have added your domain, save the file.
 Start the Service
 In order to make a new user, we first have to start the service.
 
-sudo service ejabberd start
+> sudo service ejabberd start
+
 Make a User
 To add a new user, run the following command:
 
