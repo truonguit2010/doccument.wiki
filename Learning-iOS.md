@@ -1,4 +1,13 @@
-# Resign Enterprise form Store version or Dev Version.
+## Resign Enterprise form Store version or Dev Version.
+
+**Mục đích:** Thay đổi bundle_id và các thông tin trong info.plist sau đó resign lại thành một file ipa mới.
+
+**Các điều cần biết:** 
+
+* File ipa: File ipa để resign và thay đổi thông tin.
+* Bundle ID: id mới của ipa khi resign thành ipa mới.
+* Provisioning: File provisioning của bạn. Lấy file này từ apple dev. File này phải cùng bundle_id với bundle_id bạn muốn thay đổi.
+* entilements file: File này sẽ tự động tạo ra cho bạn, và sẽ tự động xóa đi khi resign xong.
 ```
 #!/bin/sh
 # duong dan den thu muc chua file command hien tai
